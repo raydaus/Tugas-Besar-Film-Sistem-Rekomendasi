@@ -29,6 +29,14 @@ go.work.sum
 # env file
 .env
 
+# Dataset MovieLens (terlalu besar untuk GitHub, batasnya 100 MB per file)
+movie.csv
+rating.csv
+genome_scores.csv
+genome_tags.csv
+link.csv
+tag.csv
+
 # Editor/IDE
 # .idea/
 # .vscode/
